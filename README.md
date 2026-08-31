@@ -1,6 +1,6 @@
-# Robobites Identity Service
+# Caldova Identity Service
 
-Identity Service owns customer accounts, sign-in, operator lookups, and short-lived delivery sessions for Robobites.
+Identity Service owns customer accounts, sign-in, operator lookups, and short-lived delivery sessions for Caldova.
 
 ## Features
 
@@ -42,4 +42,4 @@ Useful routes:
 - `GET /me`
 - `GET /admin/accounts`
 
-The service stores data in memory for local development. Production deployments attach the same route layer to the account store managed by the platform.
+The service stores data in memory for local development. Production deployments attach the same route layer to the account store managed by the platform.
